@@ -16,14 +16,9 @@
 
 # FLUXO PRINCIPAL 
 
-| Ações do Ator      | Ações do Sistema                                                       |
-| ------------------ | ---------------------------------------------------------------------- |
-| 1.	O assinante clica em montar seu kit                |  2.	Sistema busca informações de produtos disponíveis 3.	Sistema exibe tela com os produtos e quantidades que podem ser escolhidas   |
-|  4.	O assinante seleciona as quantidades de cada produto que deseja       |   5.	O sistema exibe um retorno visual de que as quantidades estão sendo adicionadas ao kit 6. O sistema exibe uma opção de finalizar o kit         |
-|  7.	O assinante clica em finalizar e assinar | 8.	O sistema exibe um resumo dos itens do kit 9.	O sistema exibe o botão de confirmar e ir para pagamento |
-|10.	O assinante confirma e vai para a tela de pagamento |	11.	O sistema exibe a tela para preenchimento das informações de cartão de crédito e endereço de recebimento |
-|12.	O assinante preenche as informações de cartão de crédito e clica em assinar. | 13.	O sistema recebe as informações de cartão. 14.	O sistema envia as informações de cartão de crédito para a operadora de cartão. |
-|15.	A operadora de cartão recebe as informações de compra 16.	A operadora valida as informações e envia a confirmação para o sistema	| 17.	O sistema recebe a validação da operadora de cartão 18.	O sistema exibe uma tela com a informação de compra confirmada 19.	O sistema exibe uma tela com a informação do status da assinatura |
+![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/03c067db-db43-4a27-af6b-a90a94efeb7a)
+![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/53af7482-ac5d-445e-b7cc-9b1baf29cd3c)
+
 
 
 
