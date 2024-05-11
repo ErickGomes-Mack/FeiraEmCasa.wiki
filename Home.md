@@ -47,7 +47,11 @@
 
 # DIAGRAMA DE CLASSES DE DOMÍNIO
 
-![Diagrama sem nome](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/fe95491e-0ede-4a12-8a0c-fea48da19992)
+![Imagem do WhatsApp de 2024-05-10 à(s) 21 50 23_403c0e90](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/8d73f497-f3dc-4f27-bd07-498fb581f1da)
+
+#DIAGRAMA DE SEQuÊNCIA
+![Imagem do WhatsApp de 2024-05-10 à(s) 21 50 24_9f2ef84d](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/b6f24deb-f7b4-4e24-9e74-cbb838f6cf6a)
+
 
 
 > [Erick Caua Ferreira Gomes](https://github.com/ErickGomes-Mack)
