@@ -16,41 +16,22 @@
 
 # FLUXO PRINCIPAL 
 
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/03c067db-db43-4a27-af6b-a90a94efeb7a)
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/53af7482-ac5d-445e-b7cc-9b1baf29cd3c)
+![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/3e55e107-7e0f-49d9-9599-1a445dd1ab0f)
+![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/d1e90c94-217b-4e64-9aea-9c3f08c0d3d1)
 
 
 
 
-# PROTOTIPAGEM 
-
-## Tela início
-
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/0e10ea1b-5bd7-49e8-900b-15adf0daef6a)
-
-## Selecionando produtos
-
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/e8b4798c-34f6-4836-8d20-3013f8e02397)
-
-## Revisando kit 
-
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/7117fd95-c14a-46a2-9043-effb8cae3da1)
-
-## Dados de pagamento
-
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/c674d278-3c51-4b5b-875d-ab7576bbdf1f)
-
-## Status da assinatura
-
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/b27340ed-11bb-4943-b740-2ec9e2821604)
 
 
 # DIAGRAMA DE CLASSES DE DOMÍNIO
+![Classe UML - Classe UML](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/e6f46d6a-746e-498e-ab81-44b65aa477a9)
 
-![Imagem do WhatsApp de 2024-05-10 à(s) 21 50 23_403c0e90](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/8d73f497-f3dc-4f27-bd07-498fb581f1da)
 
-#DIAGRAMA DE SEQuÊNCIA
-![Imagem do WhatsApp de 2024-05-10 à(s) 21 50 24_9f2ef84d](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/b6f24deb-f7b4-4e24-9e74-cbb838f6cf6a)
+
+#DIAGRAMA DE SEQUÊNCIA
+
+![Diagrama sem nome (1)](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/7a443455-12c5-484e-b8dd-fa38f41d19ad)
 
 
 
