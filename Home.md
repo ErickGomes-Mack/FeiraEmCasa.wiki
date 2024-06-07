@@ -3,16 +3,7 @@
 ![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/7ee32166-c7f6-448d-bffe-3d704bd3084a)
 
 
-| Identificador      | UC001                                                                  |
-| ------------------ | ---------------------------------------------------------------------- |
-| Nome               | Assinar serviço de feira                                               |
-| Atores             | Assinante  e Operadora deCartão                                        |
-| Sumário            | Permitir que o Assinante realize a assinatura do serviço na plataforma |
-| Complexidade       | Baixa                                                                  |
-| Pré-condições      | Cadastro e login na plataforma realizado                               |
-| Pós-condição       | Assinatura do serviço de Feira armazenada                              |
-| Pontos de Inclusão | N/A                                                                    |
-| Pontos de Extensão | N/A                                                                    |
+
 
 # FLUXO PRINCIPAL 
 
