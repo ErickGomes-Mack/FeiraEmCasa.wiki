@@ -1,6 +1,7 @@
 # ESPECIFICAÇÃO CASO DE USO: ASSINAR SERVIÇO
 
-![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/7ee32166-c7f6-448d-bffe-3d704bd3084a)
+![image](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/e42850a6-6e8e-4c99-9b65-3f60e98ff0d4)
+
 
 
 
