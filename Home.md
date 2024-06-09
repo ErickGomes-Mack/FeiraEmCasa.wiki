@@ -17,8 +17,8 @@
 
 
 # DIAGRAMA DE CLASSES DE DOMÍNIO
+![Classe UML - Classe UML (2)](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/58d0fb85-b84b-4046-bb6d-ecd2cb20dcad)
 
-![Classe UML - Classe UML (1)](https://github.com/ErickGomes-Mack/FeiraEmCasa/assets/111097507/9f59720a-3e61-4b58-9310-e74e10d05f9d)
 
 
 #DIAGRAMA DE SEQUÊNCIA
